@@ -20,6 +20,7 @@
 | [SNLTR](http://www.rabindra-rachanabali.nltr.org/node/1) | Classic Literature | |
 | [Bangla Tribute (বাংলা ট্রিবিউন)](http://www.banglatribune.com) | Online News | |
 | [NTV (এনটিভি)](http://www.ntvbd.com) | Online News | |
+| [Priyo (প্রিয়.কম)](http://www.priyo.com) | Online Media | |
 | Banglapedia (বাংলাপিডিয়া) | Encyclopedia | |
 | Wikipedia (উইকিপিডিয়া) | Encyclopedia ** | |
 
