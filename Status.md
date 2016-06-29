@@ -2,23 +2,24 @@
 
 | Name  | Type | Status  |
 |:-:|---|---|
-| Prothom Alo (প্রথম আলো) | Newspaper | ✔ |
-| Ittefaq (ইত্তেফাক) | Newspaper |✔ |
-| Bangladesh Pratidin (বাংলাদেশ প্রতিদিন) | Newspaper |✔ |
-| banglanews24 (বাংলানিউজ২৪) | Online News |WIP |
-| Kalerkantho (কালের কণ্ঠ) | Newspaper | |
-| Jugantor (যুগান্তর) | Newspaper | |
-| Janakantha (জনকণ্ঠ) | Newspaper | |
-| Inqilab (ইনকিলাব) | Newspaper | |
-| Samakal (সমকাল) | Newspaper | |
-| Bhorer Kagoj (ভোরের কাগজ) | Newspaper | |
-| bdnews24 (বিডিনিউজ২৪) | Online News | |
-| earki (eআরকি) | Satire News | |
-| somewhereinblog (সামহোয়্যারইন ব্লগ) | Public Blog ** | |
-| TechTunes (টেকটিউনস) | Public Blog ** | |
+| [Prothom Alo (প্রথম আলো)](http://www.prothom-alo.com/) | Newspaper | ✔ |
+| [Ittefaq (ইত্তেফাক)](http://www.ittefaq.com.bd/) | Newspaper |✔ |
+| [Bangladesh Pratidin (বাংলাদেশ প্রতিদিন)](http://www.bd-pratidin.com/) | Newspaper |✔ |
+| [banglanews24 (বাংলানিউজ২৪)](http://www.banglanews24.com) | Online News |WIP |
+| [Kalerkantho (কালের কণ্ঠ)](http://www.kalerkantho.com/index.php) | Newspaper | |
+| [Jugantor (যুগান্তর)](http://www.jugantor.com/) | Newspaper | |
+| [Janakantha (জনকণ্ঠ)](https://www.dailyjanakantha.com/) | Newspaper | |
+| [Inqilab (ইনকিলাব)](https://www.dailyinqilab.com/) | Newspaper | |
+| [Samakal (সমকাল)](http://bangla.samakal.net/) | Newspaper | |
+| [Bhorer Kagoj (ভোরের কাগজ)](http://bangla.samakal.net/) | Newspaper | |
+| [bdnews24 (বিডিনিউজ২৪)](http://bangla.bdnews24.com) | Online News | |
+| [earki (eআরকি)](http://www.earki.com/) | Satire News | |
+| [somewhereinblog (সামহোয়্যারইন ব্লগ)](http://somewhereinblog.net/) | Public Blog ** | |
+| [TechTunes (টেকটিউনস)](http://www.techtunes.com.bd/) | Public Blog ** | |
 | [Global Voices (Bangla)](https://bn.globalvoices.org/) | Public Blog ** | |
 | [SNLTR](http://www.rabindra-rachanabali.nltr.org/node/1) | Classic Literature | |
-| Bangla Tribute (বাংলা ট্রিবিউন) | Online News | |
+| [Bangla Tribute (বাংলা ট্রিবিউন)](http://www.banglatribune.com) | Online News | |
+| [NTV (এনটিভি)](http://www.ntvbd.com) | Online News | |
 | Banglapedia (বাংলাপিডিয়া) | Encyclopedia | |
 | Wikipedia (উইকিপিডিয়া) | Encyclopedia ** | |
 
