@@ -1,7 +1,7 @@
 ### Content sources
 
 | Name  | Type | Status  |
-|:-:|:-:-|:-:|
+|:-:|:-:|:-:|
 | [Prothom Alo (প্রথম আলো)](http://www.prothom-alo.com/) | Newspaper | ✔ |
 | [Ittefaq (ইত্তেফাক)](http://www.ittefaq.com.bd/) | Newspaper | ✔ |
 | [Bangladesh Pratidin (বাংলাদেশ প্রতিদিন)](http://www.bd-pratidin.com/) | Newspaper |✔ |
