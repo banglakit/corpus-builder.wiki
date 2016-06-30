@@ -11,7 +11,7 @@
 | [Janakantha (জনকণ্ঠ)](https://www.dailyjanakantha.com/) | Newspaper | ✔ |
 | [Inqilab (ইনকিলাব)](https://www.dailyinqilab.com/) | Newspaper | ✔ |
 | [Samakal (সমকাল)](http://bangla.samakal.net/) | Newspaper | |
-| [Bhorer Kagoj (ভোরের কাগজ)](http://bangla.samakal.net/) | Newspaper | |
+| [Bhorer Kagoj (ভোরের কাগজ)](http://www.bhorerkagoj.net) | Newspaper | |
 | [bdnews24 (বিডিনিউজ২৪)](http://bangla.bdnews24.com) | Online News | |
 | [earki (eআরকি)](http://www.earki.com/) | Satire News | |
 | [somewhereinblog (সামহোয়্যারইন ব্লগ)](http://somewhereinblog.net/) | Public Blog ** | |
