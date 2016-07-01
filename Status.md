@@ -2,15 +2,15 @@
 
 | Name  | Type | Cat+Page | Cat+Date | Archive |
 |:-:|:-:|:-:|:-:|:-:|
-| [Prothom Alo (প্রথম আলো)](http://www.prothom-alo.com/) | Newspaper | - | - | ✔ |
+| [Prothom Alo (প্রথম আলো)](http://www.prothom-alo.com/) | Newspaper | ✔ | - | ✔ |
 | [Ittefaq (ইত্তেফাক)](http://www.ittefaq.com.bd/) | Newspaper | ✔ | ✔ | ✘ |
 | [Bangladesh Pratidin (বাংলাদেশ প্রতিদিন)](http://www.bd-pratidin.com/) | Newspaper | ✔ | ✔ | ✘ |
 | [banglanews24 (বাংলানিউজ২৪)](http://www.banglanews24.com) | Online News | ✔ | ✘ | ✘ |
-| [Kalerkantho (কালের কণ্ঠ)](http://www.kalerkantho.com/index.php) | Newspaper | ✘ | - | ✘ |
-| [Jugantor (যুগান্তর)](http://www.jugantor.com/) | Newspaper | - | - | - |
+| [Kalerkantho (কালের কণ্ঠ)](http://www.kalerkantho.com/index.php) | Newspaper | ✘ | ✔ | ✘ |
+| [Jugantor (যুগান্তর)](http://www.jugantor.com/) | Newspaper | - | ✔ | - |
 | [Janakantha (জনকণ্ঠ)](https://www.dailyjanakantha.com/) | Newspaper | ✘ | ✔ | ✘ |
 | [Inqilab (ইনকিলাব)](https://www.dailyinqilab.com/) | Newspaper | ✘ | ✘ | ✔ |
-| [Samakal (সমকাল)](http://bangla.samakal.net/) | Newspaper |  | - |  |
+| [Samakal (সমকাল)](http://bangla.samakal.net/) | Newspaper |  | ✔ |  |
 | [Bhorer Kagoj (ভোরের কাগজ)](http://www.bhorerkagoj.net) | Newspaper | ✔ | ✔ |  |
 | [bdnews24 (বিডিনিউজ২৪)](http://bangla.bdnews24.com) | Online News |  |  | |
 | [earki (eআরকি)](http://www.earki.com/) | Satire News |  |  | |
